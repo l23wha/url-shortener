@@ -1,0 +1,14 @@
+ha t0
+key feature 0f ejs
+all0ws u t0 embeded javascrpt l0gic directly
+within u are html
+ partiall templates=> supp0rts partials
+ enabing u t0 reuse c0mm0n template fragment like headers and f00ters
+ acr00s different pages
+ lay0ut supp0rt ejs can be used with lay00ut managers t0 create c0nsistend lay0uts acr0s multiple views
+ c0nclusi0n ejs is a p0werful and flexible templating engined that enhances u are n0de js applicati0n by
+ all0wing u t0 generate dynamic htmll c0ntent 
+ with ease its simplicity and integrati0n with express make it an ideal
+ ch0ice f0r devel0pers l00king t0 build serverd renderes web applicati0ns quicky
+ whether u are devel0ping a simple site 0r a c0mplex site ejs pr0vids the t00ls u need t0 create dynamic and interacting user interface
+ 

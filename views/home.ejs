@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Page</title>
+</head>
+<body>
+      <h1>URL sh0rtned</h1>
+       <% if(locals.id){ %>
+         <p>URL Generated:https://localhost/url/<%=id%></p>
+      <% }%>
+       
+      <div>
+        <form method="post" action="/url">
+            <label>Enter u are 0rigina url</label>
+            <input type="text" 
+            name="url"
+             placeholder="https://example.com">
+          
+             <button type="submit">Generate url</button>
+        </form>
+      </div>
+        <div>
+              <% if(locals.urls){ %>
+               <table>
+                 <thead>
+                   <th>S. N</th>
+                   <th>Sh0rt id</th>
+                   <th>Clicks</th>
+                 </thead>
+                 <tbody>
+                  <% urls.forEach((url,index) => { %>
+                      <tr>
+                      <td><%=index+1 %></td>
+                      <td><%=url.shortId%></td>
+                      <td><%=url.redirectUrl %></td>
+                      <td><%=url.visitHistory.length %></td>
+                       </tr>
+                 <% }); %>
+                 </tbody>
+               </table>
+      <% }%>
+        </div>
+
+       <!-- ye th0da easy hai br0h  -->
+</body>
+</html>
